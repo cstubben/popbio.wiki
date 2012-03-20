@@ -30,7 +30,7 @@ The symbols in this expression must match the column names in the matrix of vita
 	  )
 	)
 
-Evaluate the R expression using a list of vital rates from a single site (vr[1,-1] in first row, skip first column)
+Evaluate the R expression using a list of vital rates from a single site (in first row, skip first column)
 
 	> eval(op, as.list(vr[1,-1]) )
 	      pcorm tuber sdlng  juv nonfl    flwer
