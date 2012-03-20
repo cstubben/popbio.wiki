@@ -34,6 +34,7 @@ A few final steps are needed to add stage class names to the matrices (taken fro
 
 	> stages <- unlist(x[[1]][2,-1]) 
 	> arel <- lapply(arel, function(x){ dimnames(x) <-list(stages, stages); x})
+	> #pop <- grep(" - ", y[,4], value=TRUE) OR
 	> pop <- c(paste(rep(c("FE", "TF", "HF", "AT") , each = 3), c("99", "00", "01"), sep = ""), "ST99")
 	> names(arel) <- pop
 	> sapply(arel, lambda)
