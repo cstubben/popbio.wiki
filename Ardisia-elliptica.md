@@ -8,7 +8,7 @@ In this example, the `readHTMLTable` function will return a list of 5 data.frame
 	> x <- readHTMLTable(url)
 	> length(x)
 	[1] 5
-	> x[5]
+	> x[[5]]
 	           V1    V2    V3                     V4    V5    V6    V7     V8     V9
 	1    Stage at                   Stage at time t                      <NA>   <NA>
 	2  time t + 1    SD    SG                     SJ    MJ    LJ    PR     SA     LA
