@@ -30,7 +30,7 @@ The symbols in this expression must match the column names in the matrix of vita
 	  )
 	)
 
-Evaluate the R expression using a list of vital rates from a single site (which are listed by rows, ignoring the first column)
+Evaluate the R expression using a list of vital rates from a single site (vr[1,-1] in first row, skip first column)
 
 	> eval(op, as.list(vr[1,-1]) )
 	      pcorm tuber sdlng  juv nonfl    flwer
@@ -82,7 +82,7 @@ Or split the vital rates and create a list of all 36 matrices.
 	nonfl     0 0.000     0 0.5 0.923  0.92300
 	flwer     0 0.000     0 0.5 0.077  0.00000
 
-And create some plots
+And create some plots 
 
      > dotchart(sort(sapply(orpu, lambda)), pch=16, xlab="Growth rate")
      > abline(v=1, lty=3)
