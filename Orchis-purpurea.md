@@ -6,13 +6,13 @@ orchid. Ecology. 91:119-129.
 
 	> url<-"http://www.esapubs.org/archive/ecol/E091/011/appendix-B.htm"
 	> vr <- readHTMLTable(url, header=TRUE, which=1, col=c("character", rep("numeric",15)) )
-	> vr[1:5,1:7]
-	   Site-Year      φ     υ    π     ε    σ1    σ2
-	1 S1 '02-'03 32.375 0.019 6000 0.023 0.012 0.041
-	2 S1 '03-'04 34.538 0.033 6000 0.023 0.027 0.050
-	3 S1 '04-'05 32.200 0.019 6000 0.023 0.011 0.109
-	4 S1 '05-'06 28.167 0.012 6000 0.023 0.000 0.044
-	5 S1 '06-'07 33.000 0.030 6000 0.023 0.000 0.000
+	> vr[1:5,]
+	   Site-Year      φ     υ    π     ε    σ1    σ2 σ3  σ4   σ5    σ6 γ53   γ54 γ64   γ65   γ56
+	1 S1 '02-'03 32.375 0.019 6000 0.023 0.012 0.041  1 1.0 1.00 1.000   0 0.250   0 0.385 0.625
+	2 S1 '03-'04 34.538 0.033 6000 0.023 0.027 0.050  1 0.8 1.00 1.000   0 0.500   0 0.125 0.769
+	3 S1 '04-'05 32.200 0.019 6000 0.023 0.011 0.109  1 1.0 1.00 0.833   0 0.333   0 0.364 0.800
+	4 S1 '05-'06 28.167 0.012 6000 0.023 0.000 0.044  1 1.0 1.00 0.923   0 0.500   0 0.077 1.000
+	5 S1 '06-'07 33.000 0.030 6000 0.023 0.000 0.000  1 1.0 0.95 1.000   0 0.500   0 0.447 1.000
 
 
 Create an expression listing vital rates from [equation 1](http://www.esajournals.org/doi/full/10.1890/08-2321.1) and include the code to format a square matrix.
@@ -84,8 +84,8 @@ Or split the vital rates and create a list of all 36 matrices.
 
 And create some plots
 
-    dotchart(sort(sapply(orpu, lambda)), pch=16, xlab="Growth rate")
-    abline(v=1, lty=3)
+     > dotchart(sort(sapply(orpu, lambda)), pch=16, xlab="Growth rate")
+     > abline(v=1, lty=3)
 
 
 
