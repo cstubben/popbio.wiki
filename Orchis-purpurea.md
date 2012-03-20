@@ -81,3 +81,12 @@ Or split the vital rates and create a list of all 36 matrices.
 	juv       0 0.000     1 0.5 0.000  0.00000
 	nonfl     0 0.000     0 0.5 0.923  0.92300
 	flwer     0 0.000     0 0.5 0.077  0.00000
+
+And create some plots
+
+    dotchart(sort(sapply(orpu, lambda)), pch=16, xlab="Growth rate")
+    abline(v=1, lty=3)
+
+
+
+
