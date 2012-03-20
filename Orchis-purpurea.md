@@ -16,7 +16,7 @@ orchid. Ecology. 91:119-129.
 
 
 Create an expression listing vital rates from [equation 1](http://www.esajournals.org/doi/full/10.1890/08-2321.1) and include the code to format a square matrix.
-The symbols in this expression must match the column names in the matrix of vital rates above in order for `eval` to work in the final code block.
+The symbols in this expression must match the column names in the matrix of vital rates above in order for `eval` to work in the next code block.
 
 	> op <- expression(matrix2(  c(
 	0,  0,  0,          0,              0,          φ*υ*π*ε,
@@ -43,11 +43,9 @@ Evaluate the R expression using a list of vital rates from a single site (which 
 
 Or split the vital rates and create a list of all 36 matrices.
 
-
-> orpu <- lapply( split(vr[,-1], 1:36), function(x) eval(op, as.list(x)))
-> names(orpu)<- gsub("'", "", vr[,1])
-> orpu[1:4]
-
+	> orpu <- lapply( split(vr[,-1], 1:36), function(x) eval(op, as.list(x)))
+	> names(orpu)<- gsub("'", "", vr[,1])
+	> orpu[1:4]
 	$`S1 02-03`
 	      pcorm tuber sdlng  juv nonfl    flwer
 	pcorm 0.000 0.000     0 0.00 0.000 84.88725
