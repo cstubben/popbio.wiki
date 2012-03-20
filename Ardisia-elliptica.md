@@ -8,7 +8,7 @@ In this example, the `readHTMLTable` function will return a list of 5 data.frame
 	> x <- readHTMLTable(url)
 	> length(x)
 	[1] 5
-	> x[[5]]
+	> x[5]
 	           V1    V2    V3                     V4    V5    V6    V7     V8     V9
 	1    Stage at                   Stage at time t                      <NA>   <NA>
 	2  time t + 1    SD    SG                     SJ    MJ    LJ    PR     SA     LA
@@ -37,8 +37,8 @@ A few final steps are needed to add stage class names to the matrices (taken fro
 	> pop <- c(paste(rep(c("FE", "TF", "HF", "AT") , each = 3), c("99", "00", "01"), sep = ""), "ST99")
 	> names(arel) <- pop
 	> sapply(arel, lambda)
-	     FE99      FE00      FE01      TF99      TF00      TF01      HF99      HF00      HF01      AT99      AT00      AT01      ST99 
-	1.0390576 0.9933922 1.0022768 1.2961046 1.0595440 1.1326982 1.0710221 1.0326227 1.0979618 1.0534461 1.0879240 0.9990180 1.3038567 
+	 FE99  FE00  FE01  TF99  TF00  TF01  HF99  HF00  HF01  AT99  AT00  AT01  ST99 
+	1.039 0.993 1.002 1.296 1.060 1.133 1.071 1.033 1.098 1.053 1.088 0.999 1.304 
 	> image2(arel[[1]])
 
 
