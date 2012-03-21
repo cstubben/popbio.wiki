@@ -38,7 +38,7 @@ A few final steps are needed to add stage class names to the matrices (taken fro
 ```R
 > stages <- unlist(x[[1]][2,-1]) 
 > arel <- lapply(arel, function(x){ dimnames(x) <-list(stages, stages); x})
-> #pop <- grep(" - ", y[,4], value=TRUE) OR
+> #pop <- grep(" - ", y[,4], value=TRUE) # some with &nbsp; OR
 > pop <- c(paste(rep(c("FE", "TF", "HF", "AT") , each = 3), c("99", "00", "01"), sep = ""), "ST99")
 > names(arel) <- pop
 > sapply(arel, lambda)
@@ -46,4 +46,4 @@ A few final steps are needed to add stage class names to the matrices (taken fro
 1.039 0.993 1.002 1.296 1.060 1.133 1.071 1.033 1.098 1.053 1.088 0.999 1.304 
 > image2(arel[[1]])
 ```
-
+![image2](/cstubben/popbio/raw/master/.plots/ardisia.png)
