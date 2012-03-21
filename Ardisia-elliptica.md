@@ -1,6 +1,6 @@
 The following code will download the projection matrices in [Appendix E](http://www.esapubs.org/archive/ecol/E086/142/appendix-E.htm) from 
 
-Koop and Carol C. Horvitz. 2005. Projection matrix analysis of the demography of an invasive, nonnative shrub (Ardisia elliptica). Ecology 86:2661–2672.
+*Koop and Carol C. Horvitz. 2005. Projection matrix analysis of the demography of an invasive, nonnative shrub (Ardisia elliptica). Ecology 86:2661–2672*
 
 In this example, the `readHTMLTable` function will return a list of 5 data.frames, one for each population.  Each population has three matrices except for Schinus Thicket below.
 
