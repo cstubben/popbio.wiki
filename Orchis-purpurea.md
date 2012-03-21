@@ -1,8 +1,8 @@
 The following code will download the table of vital rates in [Appendix B](http://www.esapubs.org/archive/ecol/E091/011/appendix-B.htm) from 
 
-Jacquemyn, H., R. Brys, E. Jongejans 2010. Seed limitation restricts
+*Jacquemyn, H., R. Brys, E. Jongejans 2010. Seed limitation restricts
 population growth in shaded populations of a perennial woodland
-orchid. Ecology. 91:119-129.
+orchid. Ecology. 91:119-129*
 
 	> url<-"http://www.esapubs.org/archive/ecol/E091/011/appendix-B.htm"
 	> vr <- readHTMLTable(url, header=TRUE, which=1, col=c("character", rep("numeric",15)) )
