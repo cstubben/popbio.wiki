@@ -6,7 +6,7 @@ In this example, the `readHTMLTable` function will return a list of 5 data.frame
 
 ```R
 url <- "http://www.esapubs.org/archive/ecol/E086/142/appendix-E.htm"
-x <- readHTMLTable(url)
+x <- readHTMLTable(url, stringsAsFactors=FALSE)
 length(x)
 x[[5]]  
            V1    V2    V3                     V4    V5    V6    V7     V8     V9
