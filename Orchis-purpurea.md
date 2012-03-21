@@ -43,50 +43,51 @@ Evaluate the R expression using a list of vital rates from a single site (in fir
 
 Or split the vital rates and create a list of all 36 matrices.
 
-	> orpu <- lapply( split(vr[,-1], 1:36), function(x) eval(op, as.list(x)))
-	> names(orpu)<- gsub("'", "", vr[,1])
-	> orpu[1:4]
-	$`S1 02-03`
-	      pcorm tuber sdlng  juv nonfl    flwer
-	pcorm 0.000 0.000     0 0.00 0.000 84.88725
-	tuber 0.012 0.000     0 0.00 0.000  0.00000
-	sdlng 0.000 0.041     0 0.00 0.000  0.00000
-	juv   0.000 0.000     1 0.75 0.000  0.00000
-	nonfl 0.000 0.000     0 0.25 0.615  0.62500
-	flwer 0.000 0.000     0 0.25 0.385  0.37500
-	
-	$`S1 03-04`
-	      pcorm tuber sdlng juv nonfl    flwer
-	pcorm 0.000  0.00     0 0.0 0.000 157.2861
-	tuber 0.027  0.00     0 0.0 0.000   0.0000
-	sdlng 0.000  0.05     0 0.0 0.000   0.0000
-	juv   0.000  0.00     1 0.4 0.000   0.0000
-	nonfl 0.000  0.00     0 0.4 0.875   0.7690
-	flwer 0.000  0.00     0 0.4 0.125   0.2310
-	
-	$`S1 04-05`
-	      pcorm tuber sdlng   juv nonfl   flwer
-	pcorm 0.000 0.000     0 0.000 0.000 84.4284
-	tuber 0.011 0.000     0 0.000 0.000  0.0000
-	sdlng 0.000 0.109     0 0.000 0.000  0.0000
-	juv   0.000 0.000     1 0.667 0.000  0.0000
-	nonfl 0.000 0.000     0 0.333 0.636  0.6664
-	flwer 0.000 0.000     0 0.333 0.364  0.1666
-	
-	$`S1 05-06`
- 	     pcorm tuber sdlng juv nonfl    flwer
-	pcorm     0 0.000     0 0.0 0.000 46.64455
-	tuber     0 0.000     0 0.0 0.000  0.00000
-	sdlng     0 0.044     0 0.0 0.000  0.00000
-	juv       0 0.000     1 0.5 0.000  0.00000
-	nonfl     0 0.000     0 0.5 0.923  0.92300
-	flwer     0 0.000     0 0.5 0.077  0.00000
+```R
+> orpu <- lapply( split(vr[,-1], 1:36), function(x) eval(op, as.list(x)))
+> names(orpu)<- gsub("'", "", substr(vr[,1],1,6) )
+> orpu[1:4]
+      pcorm tuber sdlng  juv nonfl  flwer
+pcorm 0.000 0.000     0 0.00 0.000 84.887
+tuber 0.012 0.000     0 0.00 0.000  0.000
+sdlng 0.000 0.041     0 0.00 0.000  0.000
+juv   0.000 0.000     1 0.75 0.000  0.000
+nonfl 0.000 0.000     0 0.25 0.615  0.625
+flwer 0.000 0.000     0 0.25 0.385  0.375
 
-And create some plots 
+$`S1 03`
+      pcorm tuber sdlng juv nonfl   flwer
+pcorm 0.000  0.00     0 0.0 0.000 157.286
+tuber 0.027  0.00     0 0.0 0.000   0.000
+sdlng 0.000  0.05     0 0.0 0.000   0.000
+juv   0.000  0.00     1 0.4 0.000   0.000
+nonfl 0.000  0.00     0 0.4 0.875   0.769
+flwer 0.000  0.00     0 0.4 0.125   0.231
 
-     > dotchart(sort(sapply(orpu, lambda)), pch=16, xlab="Growth rate")
-     > abline(v=1, lty=3)
+$`S1 04`
+      pcorm tuber sdlng   juv nonfl  flwer
+pcorm 0.000 0.000     0 0.000 0.000 84.428
+tuber 0.011 0.000     0 0.000 0.000  0.000
+sdlng 0.000 0.109     0 0.000 0.000  0.000
+juv   0.000 0.000     1 0.667 0.000  0.000
+nonfl 0.000 0.000     0 0.333 0.636  0.666
+flwer 0.000 0.000     0 0.333 0.364  0.167
 
+$`S1 05`
+      pcorm tuber sdlng juv nonfl  flwer
+pcorm     0 0.000     0 0.0 0.000 46.645
+tuber     0 0.000     0 0.0 0.000  0.000
+sdlng     0 0.044     0 0.0 0.000  0.000
+juv       0 0.000     1 0.5 0.000  0.000
+nonfl     0 0.000     0 0.5 0.923  0.923
+flwer     0 0.000     0 0.5 0.077  0.000
+```
+And finally create some plots.
 
+```R
+> dotchart(sort(sapply(orpu, lambda)), pch=16, xlab="Growth rate")
+> abline(v=1, lty=3)
+```
+![dotchart](/cstubben/popbio/raw/master/.plots/orchis.png)
 
 
