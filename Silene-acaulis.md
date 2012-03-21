@@ -24,7 +24,7 @@ for ( i in 1:n)
    x <- paste("http://www.esapubs.org/archive/mono/M075/004/", pop[i],".txt", sep="")
    if(pop[i] == "PA98"){
       # missing commas in row 2, last 3 values
-      y <- read.table(url , sep=",", fill=TRUE)
+      y <- read.table(url , sep=",", fill=TRUE, stringsAsFactors=FALSE)
       y[2,10:12] <- unlist(strsplit(y[2,10], "   "))
    }else{
       y <- read.table(x,  sep=",")
