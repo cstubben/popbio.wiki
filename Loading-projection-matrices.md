@@ -2,6 +2,8 @@ These examples illustrate how to load projection matrices from published demogra
 
 The `scan` function may be used to copy and paste from pdf documents
 
+* [[Sarracenia purpurea]] 
+
 The `read.table` function reads from delimited files, locally or on the web.
 
 * [[Silene acaulis]] 
