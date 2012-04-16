@@ -8,7 +8,7 @@ In this example, the `readHTMLTable` function will return a list of 5 data.frame
 url <- "http://www.esapubs.org/archive/ecol/E086/142/appendix-E.htm"
 x <- readHTMLTable(url, stringsAsFactors=FALSE)
 length(x)
-x[[5]]  
+x'[[5]]  
            V1    V2    V3                     V4    V5    V6    V7     V8     V9
 1    Stage at                   Stage at time t                      <NA>   <NA>
 2  time t + 1    SD    SG                     SJ    MJ    LJ    PR     SA     LA
@@ -35,7 +35,7 @@ arel <- lapply(arel, data.matrix)
 A few final steps are needed to add stage class names to the matrices (taken from the second row) and population-year to the list names.  
 
 ```R
-stages <- unlist(x[[1]][2,-1]) 
+stages <- unlist(x'[[1]][2,-1]) 
 arel <- lapply(arel, function(x){ dimnames(x) <-list(stages, stages); x})
 #pop <- grep(" - ", y[,4], value=TRUE) # some with &nbsp; OR
 pop <- c(paste(rep(c("FE", "TF", "HF", "AT") , each = 3), c("99", "00", "01"), sep = ""), "ST99")
@@ -43,6 +43,6 @@ names(arel) <- pop
 sapply(arel, lambda)
  FE99  FE00  FE01  TF99  TF00  TF01  HF99  HF00  HF01  AT99  AT00  AT01  ST99 
 1.039 0.993 1.002 1.296 1.060 1.133 1.071 1.033 1.098 1.053 1.088 0.999 1.304 
-image2(arel[[1]])
+image2(arel'[[1]])
 ```
 ![image2](/cstubben/popbio/raw/master/.plots/ardisia.png)
