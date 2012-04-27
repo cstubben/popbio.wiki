@@ -124,5 +124,13 @@ projection.matrix(trans01)
   flwr 0.3  0.4
 ```
 
+You can also resample these transitions and create 100 bootstrap matrices
+
+```R
+x <- boot.transitions(trans01, 100)$lambda
+quantile(x, c(.05,.95))
+       5%       95% 
+0.6046185 1.4914906 
+```
 
 
