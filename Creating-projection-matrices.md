@@ -2,7 +2,7 @@ Before creating a projection matrix, it is important to consider the timing of t
 
 Consider a plant with three life history stages, seeds (no seed bank), small vegetative plants, and large flowering plants.  Every year, 11% of the seeds germinate and grow into small vegetative plants the next year, 30% of small plants survive and grow into flowering plants, and 40% of flowering plants survive and flower again the next year. Flowering plants typically produce 4 fruits with 5 seeds each (20 total seeds). The following code can be used to construct models for either census.
 
-Save the vital rates in a list and construct the projection model for a post-breeding census using an expression. In this census, the fertilities include the probability that a plant will survive over the census interval to give "birth" to a seed.
+Save the vital rates in a list and construct the projection model for a post-breeding census using an expression. In this census, the fertilities include the probability that a plant will survive over the census interval to give "birth" to a seed just before the census.
 
 ```R
 vr <- list( s0=0.11 , s1=0.3, s2=0.4, f2=20 )
@@ -27,7 +27,7 @@ lambda(A1)
 [1] 1.0366
 ```
 
-Next, arrange the vital rates for a pre-breeding census.  Since the seeds are "born" just after the census, the survival rate of seeds over the census interval is included in the fertility estimate and a separate "seed" stage is not included in the model (since there is not a long-term seed bank).
+Next, arrange the vital rates for a pre-breeding census.  Since the seeds are "born" just after the census, the survival rate of seeds over the census interval is included in the fertility estimate and a separate "seed" stage is not included in the model (since there is no long-term seed bank).
 
 ```R
 pre <- expression(matrix2(c(
