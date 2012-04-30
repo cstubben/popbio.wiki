@@ -31,7 +31,7 @@ for ( i in 1:n)
    }
    y <- data.matrix(y)
    dimnames(y) <- list(stages,stages)
-   silene'[[i]] <- y
+   silene[[i]] <- y
 }
 # check results
 sapply(silene, lambda)
