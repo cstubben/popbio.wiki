@@ -90,7 +90,7 @@ The next year, we recorded the fates of the tagged plants and mark any new recru
 
       x2 <- data.frame(id=1:26, fate=rep(c("dead", "flwr", "dead", "veg"), c(7,5,3,11) ))
 
-Finally, join the two censuses and add individual fertilities based on the proportional reproductive outputs of flowering plants and the total number of new vegetative plants at the end of the interval (11 new recruits).
+Join the two censuses and add individual fertilities based on the proportional reproductive outputs of flowering plants and the total number of new vegetative plants at the end of the interval (11 new recruits).
 
 ```R
 trans01 <- merge(x1, x2, by="id", sort=FALSE)
