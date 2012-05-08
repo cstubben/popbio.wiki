@@ -86,7 +86,7 @@ x1
 15 15 2011  flwr      2
 ```
 
-The next year, we recorded the fates of the tagged plants and mark any new recruits.  
+The next year, we recorded the fates of the tagged plants and mark 11 new recruits.  
 
       x2 <- data.frame(id=1:26, fate=rep(c("dead", "flwr", "dead", "veg"), c(7,5,3,11) ))
 
