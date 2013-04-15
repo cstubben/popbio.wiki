@@ -23,6 +23,15 @@ stages<-  c("germinants", "seedlings", "1-leaf", "small 3-leaf", "large 3-leaf",
 trgr <- subset(x, SPP=="TRGR")
 A <- lapply(trgr$Mx,  convert_mx,  stages)
 names(A) <- paste( substr(trgr$POP, 6,7), substr(trgr$YR, 3,4), sep="")
+A[[1]]
+             germinants seedlings     1-leaf small 3-leaf large 3-leaf reproductive
+germinants        0.000     0.000 0.00000000    0.0000000   0.00000000   12.9099600
+seedlings         0.194     0.000 0.00000000    0.0000000   0.00000000    0.0000000
+1-leaf            0.000     0.321 0.82051282    0.0000000   0.00000000    0.0000000
+small 3-leaf      0.000     0.000 0.07051282    0.9047619   0.07692308    0.0000000
+large 3-leaf      0.000     0.000 0.00000000    0.0952381   0.80769231    0.2884615
+reproductive      0.000     0.000 0.00000000    0.0000000   0.11538462    0.7115385
+
 image2(A[[1]], mar=c(1,7,7,1))
 sapply(A[1:7], lambda)
      DC98      DC99      DC00      DC01      WH99      WH00      WH01 
