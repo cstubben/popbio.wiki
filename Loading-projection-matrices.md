@@ -6,6 +6,7 @@ The `scan` function may be used to copy and paste from pdf documents
 
 The `read.table` function reads from delimited files, locally or on the web.
 
+* [[20 perennial plants]]
 * [[Silene acaulis]] 
 
 The `readHTMLTable` function in the `XML` package reads HTML tables from web pages.
