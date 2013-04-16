@@ -15,7 +15,7 @@ Details about each population and stage classes are included in the [metadata](h
 
 ```R
 convert_mx <- function(mx, ...){
- mx <- as.numeric(strsplit(gsub(";|\\[|]", "", mx), " ")[[1]])
+ mx <- as.numeric(strsplit(gsub(";|\\\[|]", "", mx), " ")[[1]])
  matrix2(mx, ...)  # option to add stage class names
 }
 
