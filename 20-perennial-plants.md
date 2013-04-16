@@ -11,7 +11,7 @@ ARFE ASSC ASTY CIPI CYFA DIFR ERCU GEPN HARA HOCO HYCU LAVE LISC LOCO NEMA PHEM 
   14   31   35   35    9   50   40    7   64    6   30   29   15   10    5    5    5   20   12   39 
 ```
 
-Details about each population and stage classes are included in the [metadata](http://esapubs.org/archive/ecol/E093/083/metadata.htm).  Some R code is also included to convert the MATLAB matrix strings, which I have simplified below (remove ; [ ], split the string, convert to number and then format as matrix using matrix2 in popbio package).
+Details about each species, populations and stage classess are included in the [metadata](http://esapubs.org/archive/ecol/E093/083/metadata.htm).  Some R code is also included to convert the MATLAB matrix strings, which I have simplified below (remove ; [ ], split the string, convert to number and then format as matrix using matrix2 in popbio package).
 
 ```R
 convert_mx <- function(mx, ...){
