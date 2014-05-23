@@ -15,7 +15,7 @@ Details about species, populations and stage classes are included in the [metada
 
 ```R
 convert_mx <- function(mx, ...){
- mx <- as.numeric(strsplit(gsub(";|\\\[|]", "", mx), " ")[[1]])
+ mx <- as.numeric(strsplit(gsub(";|\\[|]", "", mx), " ")[[1]])
  matrix2(mx, ...)  # option to add stage class names
 }
 
