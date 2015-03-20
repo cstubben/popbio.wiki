@@ -133,4 +133,21 @@ quantile(x, c(.05,.95))
 0.6046185 1.4914906 
 ```
 
+###Note about expressions
+
+The `vitalsens` function also requires rates in an expression vector, but without any additional R code in previous examples.
+```R
+vr <- list( s0=0.11 , s1=0.3, s2=0.4, f2=20 )
+elm <- expression( 
+0,  s1*f2, s2*f2,
+s0, 0,     0,
+0,  s1,    s2)
+
+vitalsens(elm, vr)
+   estimate sensitivity elasticity
+s0     0.11  3.58568583  0.3804771
+s1     0.30  1.31475147  0.3804771
+s2     0.40  0.61952286  0.2390457
+f2    20.00  0.01972127  0.3804771
+```
 
