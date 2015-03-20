@@ -135,7 +135,7 @@ quantile(x, c(.05,.95))
 
 ###Note about expressions
 
-The `vitalsens` function also requires rates in an expression vector, but without any additional R code in previous examples.
+The `vitalsens` function also requires vital rates in an expression vector, but without any additional R code in previous examples.
 ```R
 vr <- list( s0=0.11 , s1=0.3, s2=0.4, f2=20 )
 elm <- expression( 
