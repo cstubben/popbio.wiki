@@ -150,4 +150,12 @@ s1     0.30  1.31475147  0.3804771
 s2     0.40  0.61952286  0.2390457
 f2    20.00  0.01972127  0.3804771
 ```
+You can still evaluate the expression, but use `sapply`
 
+```R
+matrix2(sapply(elm, eval, vr), stages)
+     seed veg flwr
+seed 0.00 6.0  8.0
+veg  0.11 0.0  0.0
+flwr 0.00 0.3  0.4
+```
