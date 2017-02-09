@@ -88,6 +88,6 @@ And finally create some plots.
 dotchart(sort(sapply(orpu, lambda)), pch=16, xlab="Growth rate")
 abline(v=1, lty=3)
 ```
-![dotchart](/cstubben/popbio/raw/master/.plots/orchis.png)
+![dotchart](/cstubben/popbio/raw/master/plots/orchis.png)
 
 
