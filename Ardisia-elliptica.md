@@ -45,4 +45,4 @@ sapply(arel, lambda)
 1.039 0.993 1.002 1.296 1.060 1.133 1.071 1.033 1.098 1.053 1.088 0.999 1.304 
 image2(arel[[1]])
 ```
-![image2](/cstubben/popbio/raw/master/.plots/ardisia.png)
+![image2](/cstubben/popbio/raw/master/plots/ardisia.png)
