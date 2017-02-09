@@ -12,7 +12,7 @@ ggplot(a, aes(x = leaf, y = as.numeric(survived) ) ) +
    ylab("Survival probability")
 ```
 
-![jitter](/cstubben/popbio/raw/master/plots/glm_jitter.svg)
+![jitter](/cstubben/popbio/raw/master/plots/glm_jitter.png)
 
 To plot histograms, get the coordinates for each histogram bin following [this answer](http://stackoverflow.com/questions/40222599/how-can-i-re-create-this-histogram-and-curve-combo-plot-for-logistic-regression)
 
@@ -36,5 +36,5 @@ ggplot() +
   ylab("Survival probability")
  ```   
 
-![hist](/cstubben/popbio/raw/master/plots/glm_hist.svg)
+![hist](/cstubben/popbio/raw/master/plots/glm_hist.png)
         
