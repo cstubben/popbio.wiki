@@ -133,7 +133,7 @@ quantile(x, c(.05,.95))
 0.6046185 1.4914906 
 ```
 
-###Note about expressions
+### Note about expressions
 
 The `vitalsens` function also requires vital rates in an expression vector, but without any additional R code in previous examples.
 ```R
